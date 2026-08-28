@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation and First Launch](Installation-and-First-Launch)
+- [Example Dataset](Example-Dataset)
 - [Design and 3D Alignment](Design-and-3D-Alignment)
 - [Functional Targeting](Functional-Targeting)
 - [Digitizer and Five-Point Calibration](Digitizer-and-Five-Point-Calibration)

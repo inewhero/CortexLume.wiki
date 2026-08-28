@@ -20,11 +20,12 @@ The sidebars can be collapsed from the dividers. This gives the 3D workspace mor
 
 ## Recommended first session
 
-Download the optional `CortexLume-*-examples.zip` from the same release page as the installer. Start with `01-quick-start/quick-start.cortexlume`, then use the other cases for irregular patches, digitizer matching, five-point entry, and NIfTI targeting. Each case contains its own short README and input data.
+Download the optional `CortexLume-*-examples.zip` from the same release page as the installer. Start with `01-quick-start/quick-start.cortexlume`, then use the other cases for irregular patches, digitizer matching, five-point entry, and NIfTI targeting. Follow the [Example Dataset guide](Example-Dataset.md) for the files, steps, and expected result of every case.
 
 ## Guides
 
 - [Installation and First Launch](Installation-and-First-Launch.md)
+- [Example Dataset](Example-Dataset.md)
 - [Design and 3D Alignment](Design-and-3D-Alignment.md)
 - [Functional Targeting](Functional-Targeting.md)
 - [Digitizer and Five-Point Calibration](Digitizer-and-Five-Point-Calibration.md)
