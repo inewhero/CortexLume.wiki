@@ -1,6 +1,7 @@
 **CortexLume User Guide**
 
 - [Home](Home)
+- [Working with an AI Agent](Working-with-an-AI-Agent)
 - [Installation and First Launch](Installation-and-First-Launch)
 - [Example Dataset](Example-Dataset)
 - [Design and 3D Alignment](Design-and-3D-Alignment)

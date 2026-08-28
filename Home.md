@@ -24,6 +24,7 @@ Download the optional `CortexLume-*-examples.zip` from the same release page as 
 
 ## Guides
 
+- [Working with an AI Agent](Working-with-an-AI-Agent.md)
 - [Installation and First Launch](Installation-and-First-Launch.md)
 - [Example Dataset](Example-Dataset.md)
 - [Design and 3D Alignment](Design-and-3D-Alignment.md)
@@ -31,4 +32,4 @@ Download the optional `CortexLume-*-examples.zip` from the same release page as 
 - [Digitizer and Five-Point Calibration](Digitizer-and-Five-Point-Calibration.md)
 - [Projects and Exports](Projects-and-Exports.md)
 
-AI-assisted layout planning is documented separately in the repository's [Agent Guide](https://github.com/inewhero/CortexLume/blob/main/AGENT_README.md). It is not required for ordinary desktop use.
+The human workflow for AI-assisted planning is covered in [Working with an AI Agent](Working-with-an-AI-Agent.md). Client configuration and tool-level operating rules remain in the repository's [Agent Guide](https://github.com/inewhero/CortexLume/blob/main/AGENT_README.md).
