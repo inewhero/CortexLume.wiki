@@ -52,4 +52,4 @@ Load at least one visible patch, then choose one of the mutually exclusive modes
 
 Selecting the active mode again turns coverage off. Functional Map and Anatomical Coverage are alternative overlays; their underlying data remains available when you switch views.
 
-Next: [Functional Targeting](Functional-Targeting.md).
+Next: [Functional Targeting](Functional-Targeting).

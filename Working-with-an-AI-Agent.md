@@ -122,4 +122,4 @@ Ask the Agent to read the complete Quick Target catalog or list the legal Harvar
 
 Open it in CortexLume and edit the patch in **3D Align**. The MCP planner creates a scientifically evaluated starting point; the GUI is the final workspace for cap fit, hardware access, and researcher approval.
 
-Continue with [Installation and First Launch](Installation-and-First-Launch.md), the [Example Dataset](Example-Dataset.md), or [Design and 3D Alignment](Design-and-3D-Alignment.md).
+Continue with [Installation and First Launch](Installation-and-First-Launch), the [Example Dataset](Example-Dataset), or [Design and 3D Alignment](Design-and-3D-Alignment).

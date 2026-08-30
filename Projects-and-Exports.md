@@ -47,4 +47,4 @@ No edge file is generated. Node labels are present but hidden by default. If MAT
 
 Long annotation or export operations show progress in **Workflow** and provide **Cancel**. Output is written only after the requested operation completes.
 
-Return to the [User Guide home](Home.md).
+Return to the [User Guide home](Home).
